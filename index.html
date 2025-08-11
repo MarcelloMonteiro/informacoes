@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Política de Empréstimo</title>
+<style>
+  :root {
+    --primary: #ff3b3b;
+    --primary-dark: #d32f2f;
+    --bg: #f8f9fa;
+    --card-bg: #fff;
+    --text: #222;
+    --radius: 14px;
+  }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding: 16px;
+  }
+  .container {
+    max-width: 650px;
+    margin: auto;
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    padding: 20px;
+  }
+  h1 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+    color: var(--primary);
+    text-align: center;
+  }
+  .alert {
+    background: #fff5f5;
+    border-left: 5px solid var(--primary);
+    padding: 12px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    font-weight: 500;
+    color: var(--primary-dark);
+    text-align: center;
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 12px;
+  }
+  ul li {
+    background: #fdfdfd;
+    border: 1px solid #eee;
+    padding: 14px;
+    border-radius: 10px;
+    line-height: 1.45;
+  }
+  ul li strong {
+    color: var(--primary-dark);
+  }
+  footer {
+    margin-top: 14px;
+    font-size: 0.85rem;
+    color: #555;
+    text-align: center;
+  }
+  /* Botão flutuante WhatsApp */
+  .whatsapp-btn {
+    position: fixed;
+    bottom: 18px;
+    right: 18px;
+    background: #25d366;
+    color: white;
+    padding: 14px;
+    border-radius: 50%;
+    font-size: 1.6rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease;
+    z-index: 999;
+  }
+  .whatsapp-btn:hover {
+    transform: scale(1.08);
+  }
+  @media (min-width: 600px) {
+    h1 { font-size: 1.8rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>⚠ Atenção: Política de Empréstimo</h1>
+  <div class="alert">
+    Leia atentamente antes de prosseguir! O não cumprimento das regras pode resultar em confisco do bem.
+  </div>
+  
+  <ul>
+    <li>
+      <strong>1. Garantia exigida:</strong><br>
+      Para empréstimos a partir de <strong>R$ 1.000,00</strong>, será necessário apresentar um bem como garantia, cujo valor seja superior ao valor emprestado.
+    </li>
+    <li>
+      <strong>2. Multa por atraso:</strong><br>
+      Em caso de atraso no pagamento, será cobrado <strong>R$ 50,00</strong> por dia.
+    </li>
+    <li>
+      <strong>3. Confisco do bem:</strong><br>
+      Após <strong>15 dias</strong> de atraso, o bem será confiscado e utilizado para quitar a dívida.
+    </li>
+  </ul>
+  
+  <footer>
+    Este texto é informativo. As condições completas estarão no contrato oficial.
+  </footer>
+</div>
+
+<!-- Botão Flutuante WhatsApp -->
+<a href="https://wa.me/5598991623287" target="_blank" class="whatsapp-btn" aria-label="Fale conosco no WhatsApp">
+  ☎
+</a>
+
+</body>
+</html>
